@@ -1,0 +1,138 @@
+
+.hero {
+  min-height: 85vh;
+  padding: 80px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background-color: #F7F7F3;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 620px;
+}
+
+.hero-greeting {
+  color: #244B32;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero-content h1 {
+  color: #283B46;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero-content h2 {
+  color: #244B32;
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero-tagline {
+  color: #283B46;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.hero-description {
+  color: #59666C;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  padding: 13px 22px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-primary-btn {
+  background-color: #244B32;
+  color: #FFFFFF;
+  border: 1px solid #244B32;
+}
+
+.hero-primary-btn:hover {
+  background-color: #193824;
+}
+
+.hero-secondary-btn {
+  color: #244B32;
+  border: 1px solid #244B32;
+}
+
+.hero-secondary-btn:hover {
+  background-color: #E9EFE8;
+}
+
+.hero-image-container {
+  flex: 0 0 380px;
+  max-width: 380px;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* Tablet and mobile responsiveness */
+@media (max-width: 900px) {
+  .hero {
+    gap: 35px;
+  }
+
+  .hero-image-container {
+    flex-basis: 300px;
+    max-width: 300px;
+    height: 420px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 6%;
+    gap: 35px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image-container {
+    flex-basis: auto;
+    width: min(100%, 320px);
+    height: 400px;
+  }
+}
