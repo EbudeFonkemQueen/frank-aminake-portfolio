@@ -41,7 +41,7 @@ export default function Hero() {
 
       <div className="hero-image-container">
         <Image
-          src="/images/frank-aminake-site-photo.jpeg"
+          src="/Images/frank-aminake-site-photo.jpeg"
           alt="Frank Fonkem Aminake at an engineering worksite"
           width={1024}
           height={1536}
