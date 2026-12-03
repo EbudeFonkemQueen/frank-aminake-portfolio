@@ -1,9 +1,11 @@
 
 .footer {
   padding: 55px 8% 25px;
-  background-color: #283B46;
+  background-color: #465447;
   color: #F7F7F3;
 }
+
+
 
 .footer-content {
   display: flex;
